@@ -18,7 +18,7 @@ Em Portugal, a [Webreakstuff](http://webreakstuff.com) organizou o primeiro em 2
 * **BarCamp PT Primavera 10**, 5-6 Junho, Porto
 * **BarCamp PT 2011**, 11-12 Junho 2011, Coimbra
 * **BarCamp PT 2013.03**, 23 Março 2013,  Coimbra
-* [BarCamp PT X](/BarCampPTX), 3 Setembro 2016, Coimbra
+* [BarCamp PT X](BarCamp-PT-X), 3 Setembro 2016, Coimbra
 
 ## Regras do BarCamp
 
