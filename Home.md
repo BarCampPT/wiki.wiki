@@ -1,6 +1,6 @@
 # BarCamp Portugal
 
-Próxima edição: [BarCamp PT 2019](barcamppt2019)
+Próxima edição: [BarCamp PT 2019](BarCamp-PT-2019)
 
 ## Mais informações
 
