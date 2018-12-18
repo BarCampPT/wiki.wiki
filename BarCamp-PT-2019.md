@@ -10,15 +10,16 @@
 * As apresentações podem ser de 5 a 45 minutos (com tempo para Q&A);
 * Regista-te no wiki e edita esta página para te inscreveres.
 
+## Apresentações
+
+Como montar uma Rádio online - Sérgio Santos
+
 ## Inscrições
 
 * Sérgio Santos - [@sdsantos](https://twitter.com/sdsantos)
 * José Teixeira - [@jrrmtx](https://twitter.com/jrrmtx)
 * Cláudia Acabado – [@claudiaacabado](https://twitter.com/ClaudiaAcabado)
 
-## Apresentações
-
-TBA - Sérgio Santos
 
 ## Tópicos pedidos ##
 
