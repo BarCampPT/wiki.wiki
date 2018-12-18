@@ -1,5 +1,3 @@
-# BarCamp PT 2019
-
 ## Informações
 
 **Quando:** 30 de Março de 2019 (Sábado)
