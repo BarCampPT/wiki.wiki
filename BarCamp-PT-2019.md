@@ -21,6 +21,7 @@ Como montar uma Rádio online - Sérgio Santos
 * José Teixeira - [@jrrmtx](https://twitter.com/jrrmtx)
 * Cláudia Acabado – [@claudiaacabado](https://twitter.com/ClaudiaAcabado)
 * Fred Oliveira - [@f](https://twitter.com/f)
+* Henrique Macedo - [@henrikemacedo](https://twitter.com/henrikemacedo)
 
 
 ## Tópicos pedidos ##
