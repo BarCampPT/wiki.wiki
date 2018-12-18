@@ -1,20 +1,19 @@
 Exactamente 10 anos depois do primeiro, o BarCamp PT volta a acontecer em Coimbra. [Porquê?](https://groups.google.com/d/msg/barcamp-portugal/aefpbngw0ZA/7MpC58kYBwAJ)
 
-Agradecimentos ao Condomínio Criativo/Casa das Artes Bissaya Barreto pelo espaço e ajuda na organização.<br>
-Agradecemos também à Onfido e à Present Technologies por assegurarem cafés, bebidas e coffee breaks para os participantes.
+Agradecimentos ao Condomínio Criativo/Casa das Artes Bissaya Barreto pelo espaço e ajuda na organização. Agradecemos também à Onfido e à Present Technologies por assegurarem cafés, bebidas e coffee breaks para os participantes.
 
 ## Apresentações 
 
-* BarCamp PT: de 2006 ao X — Tiago Pinto<br>
-* [Do Take Off ao Web Summit](http://d.pr/f/yEOK) — Sérgio Santos<br>
-* A minha primeira vez num BarCamp — Alexandre Lemos<br>
+* BarCamp PT: de 2006 ao X — Tiago Pinto
+* [Do Take Off ao Web Summit](http://d.pr/f/yEOK) — Sérgio Santos
+A minha primeira vez num BarCamp — Alexandre Lemos
 * Demo: Aurora — André Macedo, Francisco Magalhães, Maria Margarida, Rafaela Ferro
 
-* Intro to RPGs — Ricardo Anderson<br>
-* Designing a Brand: Aurora — Maria Margarida, Rafaela Ferro<br>
-* Pet Projects @ WaveWeb — António Rosado<br>
-* Repensar a participação na política — Ricardo Lobo<br>
-* 10 minutos de Elixir — Pedro Gaspar<br>
+* Intro to RPGs — Ricardo Anderson
+* Designing a Brand: Aurora — Maria Margarida, Rafaela Ferro
+* Pet Projects @ WaveWeb — António Rosado
+* Repensar a participação na política — Ricardo Lobo
+* 10 minutos de Elixir — Pedro Gaspar
 * Gestão aberta de comunidades — Pedro Ângelo
 
 
