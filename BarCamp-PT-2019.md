@@ -4,6 +4,7 @@
 
 **Onde:** ???
 
+**Detalhes:**
 * Entrada e participação livres: qualquer pessoa pode inscrever-se e qualquer pessoa pode fazer uma apresentação;
 * Se é a tua primeira vez num BarCamp, tens de fazer uma apresentação;
 * As apresentações podem ser sobre qualquer tema;
