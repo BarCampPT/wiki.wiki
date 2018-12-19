@@ -22,6 +22,7 @@ Como montar uma Rádio online - Sérgio Santos
 * Cláudia Acabado – [@claudiaacabado](https://twitter.com/ClaudiaAcabado)
 * Fred Oliveira - [@f](https://twitter.com/f)
 * Henrique Macedo - [@henrikemacedo](https://twitter.com/henrikemacedo)
+* Pedro Gaspar - [@pedrogaspar](https://twitter.com/pedrogaspar)
 
 
 ## Tópicos pedidos ##
@@ -32,3 +33,7 @@ Como montar uma Rádio online - Sérgio Santos
 * AR
 * Estado da Indústria Tecnológica em Coimbra
 * Acessibilidade
+* Ruby/Rails
+* Elixir/Phoenix
+* Code Maintainability
+* Tips on living on a 3+ years old code base
