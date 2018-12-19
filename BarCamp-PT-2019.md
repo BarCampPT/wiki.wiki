@@ -13,9 +13,13 @@
 
 ## Apresentações
 
+*Adiciona aqui a tua apresentação.*
+
 Como montar uma Rádio online - Sérgio Santos
 
 ## Inscrições
+
+*Inscreve-te adicionando o teu nome à lista.*
 
 * Sérgio Santos - [@sdsantos](https://twitter.com/sdsantos)
 * José Teixeira - [@jrrmtx](https://twitter.com/jrrmtx)
