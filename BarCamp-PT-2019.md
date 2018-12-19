@@ -29,6 +29,7 @@ Como montar uma Rádio online - Sérgio Santos
 * Pedro Gaspar - [@pedrogaspar](https://twitter.com/pedrogaspar)
 * Alcides Fonseca - [@alcides](https://alcidesfonseca.com)
 * Bruno Santos [@pheres](https://twitter.com/pheres)
+* Luís Cardoso [@lfac-pt](https://twitter.com/lfacpt)
 
 ## Tópicos pedidos ##
 
