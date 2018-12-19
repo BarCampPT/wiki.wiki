@@ -27,7 +27,7 @@ Como montar uma Rádio online - Sérgio Santos
 * Fred Oliveira - [@f](https://twitter.com/f)
 * Henrique Macedo - [@henrikemacedo](https://twitter.com/henrikemacedo)
 * Pedro Gaspar - [@pedrogaspar](https://twitter.com/pedrogaspar)
-
+* Alcides Fonseca - [@alcides](https://alcidesfonseca.com) 
 
 ## Tópicos pedidos ##
 
