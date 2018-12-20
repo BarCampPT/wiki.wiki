@@ -32,6 +32,7 @@ Como montar uma Rádio online - Sérgio Santos
 * Luís Cardoso [@lfac-pt](https://twitter.com/lfacpt)
 * Maria Margarida – [@mariaguigaas](https://twitter.com/mariaguigaas)
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
+* João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
 
 ## Tópicos pedidos ##
 
