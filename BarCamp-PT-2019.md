@@ -34,6 +34,7 @@ Como montar uma Rádio online - Sérgio Santos
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
 * João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
 * Pedro Batista - [@pedroseabra1091](https://twitter.com/pedroseabra1091)
+* David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
 
 ## Tópicos pedidos ##
 
