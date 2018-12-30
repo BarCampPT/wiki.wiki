@@ -16,6 +16,7 @@
 *Adiciona aqui a tua apresentação.*
 
 Como montar uma Rádio online - Sérgio Santos
+Desenvolver componentes acessíveis - Rafaela Ferro
 
 ## Inscrições
 
@@ -35,6 +36,7 @@ Como montar uma Rádio online - Sérgio Santos
 * João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
 * Pedro Batista - [@pedroseabra1091](https://twitter.com/pedroseabra1091)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
+* Rafaela Ferro - [@anarafaelaferro](https://twitter.com/anarafaelaferro)
 
 ## Tópicos pedidos ##
 
