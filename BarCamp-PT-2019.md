@@ -37,6 +37,7 @@
 * Pedro Batista - [@pedroseabra1091](https://twitter.com/pedroseabra1091)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
 * Rafaela Ferro - [@anarafaelaferro](https://twitter.com/anarafaelaferro)
+* Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 
 ## Tópicos pedidos ##
 
