@@ -38,6 +38,7 @@
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
 * Rafaela Ferro - [@anarafaelaferro](https://twitter.com/anarafaelaferro)
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
+* Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
 
 ## Tópicos pedidos ##
 
