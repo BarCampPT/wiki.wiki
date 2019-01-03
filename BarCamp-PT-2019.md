@@ -40,7 +40,7 @@
 * Rafaela Ferro - [@anarafaelaferro](https://twitter.com/anarafaelaferro)
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 * Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
-* Daniel Lopes - @danflopes (https://twitter.com/danflopes)
+* Daniel Lopes - [@danflopes](https://twitter.com/danflopes)
 
 ## Tópicos pedidos ##
 
