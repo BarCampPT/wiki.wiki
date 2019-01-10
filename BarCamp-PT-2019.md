@@ -41,6 +41,7 @@
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 * Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
 * Daniel Lopes - [@danflopes](https://twitter.com/danflopes)
+* JD Costa - [@joaodiogocosta](https://twitter.com/joaodiogocosta)
 
 ## Tópicos pedidos ##
 
