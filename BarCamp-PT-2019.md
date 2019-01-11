@@ -15,7 +15,7 @@
 
 *Adiciona aqui a tua apresentação.*
 
-* Como montar uma Rádio online - Sérgio Santos
+* Como montar uma Rádio online 📻 - Sérgio Santos
 * Desenvolver componentes acessíveis - Rafaela Ferro
 * _TBD_ - Pedro Gaspar
 
