@@ -18,6 +18,7 @@
 * Como montar uma Rádio online 📻 - Sérgio Santos
 * Desenvolver componentes acessíveis - Rafaela Ferro
 * _TBD_ - Pedro Gaspar
+* How to respect the code and be proud of your legacy? - Bruno Correia
 
 ## Inscrições
 
