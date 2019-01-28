@@ -19,6 +19,7 @@
 * Desenvolver componentes acessíveis - Rafaela Ferro
 * _TBD_ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
+* _TBD_ - Luís Cardoso
 
 ## Inscrições
 
