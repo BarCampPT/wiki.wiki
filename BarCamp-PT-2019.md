@@ -46,6 +46,8 @@
 * JD Costa - [@joaodiogocosta](https://twitter.com/joaodiogocosta)
 * Ricardo Ferreira - [@thegiantbeast](https://twitter.com/TheGiantBeast)
 * Soraia Freire - [@tinky_3000](https://twitter.com/tinky_3000)
+* Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
+
 
 ## Tópicos pedidos ##
 
