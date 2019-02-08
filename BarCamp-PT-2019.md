@@ -20,6 +20,7 @@
 * _TBD_ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * _TBD_ - Luís Cardoso
+* Serverless Applications using AWS Lambda Functions and family - José Silva
 
 ## Inscrições
 
@@ -47,6 +48,7 @@
 * Ricardo Ferreira - [@thegiantbeast](https://twitter.com/TheGiantBeast)
 * Soraia Freire - [@tinky_3000](https://twitter.com/tinky_3000)
 * Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
+* José Silva - [@josedasilva](https://twitter.com/@josedasilva)
 
 
 ## Tópicos pedidos ##
