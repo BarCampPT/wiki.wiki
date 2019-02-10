@@ -21,6 +21,7 @@
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * _TBD_ - Luís Cardoso
 * Serverless Applications using AWS Lambda Functions and family - José Silva
+* How to code Happiness? And why it may not work for you! 
 
 ## Inscrições
 
@@ -50,6 +51,7 @@
 * Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
 * José Silva - [@josedasilva](https://twitter.com/@josedasilva)
 * André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
+* Moisés Moreira - [@Moises](http://moisesmoreira.com/)
 
 
 ## Tópicos pedidos ##
