@@ -49,6 +49,7 @@
 * Soraia Freire - [@tinky_3000](https://twitter.com/tinky_3000)
 * Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
 * José Silva - [@josedasilva](https://twitter.com/@josedasilva)
+* André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
 
 
 ## Tópicos pedidos ##
