@@ -22,6 +22,7 @@
 * _TBD_ - Luís Cardoso
 * Serverless Applications using AWS Lambda Functions and family - José Silva
 * How to code Happiness? And why it may not work for you! - Moisés Moreira
+* _TBD_ - Mário Gago
 
 ## Inscrições
 
