@@ -23,6 +23,7 @@
 * Serverless Applications using AWS Lambda Functions and family - José Silva
 * How to code Happiness? And why it may not work for you! - Moisés Moreira
 * _TBD_ - Mário Gago
+* Tips to remote work with 8h difference - Francisco Magalhães
 
 ## Inscrições
 
@@ -53,6 +54,7 @@
 * José Silva - [@josedasilva](https://twitter.com/@josedasilva)
 * André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
 * Moisés Moreira - [@Moises](http://moisesmoreira.com/)
+* Francisco Magalhães - [@franciscomsm](https://www.linkedin.com/in/franciscomsm/)
 
 
 ## Tópicos pedidos ##
