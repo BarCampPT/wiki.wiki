@@ -1,6 +1,6 @@
 ## Informações
 
-**Quando:** 30 de Março de 2019 (Sábado)
+**Quando:** 30 de Março de 2019 (Sábado), das 10 às 19 horas
 
 **Onde:** [Nest Collective](https://goo.gl/maps/xbcGeJVhTPR2), Coimbra
 
