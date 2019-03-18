@@ -2,7 +2,7 @@
 
 **Quando:** 30 de Março de 2019 (Sábado)
 
-**Onde:** ???, Coimbra
+**Onde:** [Nest Collective](https://goo.gl/maps/xbcGeJVhTPR2), Coimbra
 
 **Detalhes:**
 * Entrada e participação livres: qualquer pessoa pode inscrever-se e qualquer pessoa pode fazer uma apresentação;
