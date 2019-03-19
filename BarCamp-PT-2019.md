@@ -17,7 +17,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 *Adiciona aqui a tua apresentação.*
 
 * Como montar uma Rádio online 📻 - Sérgio Santos
-* Desenvolver componentes acessíveis - Rafaela Ferro
 * _TBD_ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * _TBD_ - Luís Cardoso
@@ -44,7 +43,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
 * Pedro Batista - [@pedroseabra1091](https://twitter.com/pedroseabra1091)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
-* Rafaela Ferro - [@anarafaelaferro](https://twitter.com/anarafaelaferro)
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 * Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
 * Daniel Lopes - [@danflopes](https://twitter.com/danflopes)
