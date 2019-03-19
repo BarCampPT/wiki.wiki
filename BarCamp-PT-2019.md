@@ -41,7 +41,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * Maria Margarida – [@mariaguigaas](https://twitter.com/mariaguigaas)
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
 * João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
-* Pedro Batista - [@pedroseabra1091](https://twitter.com/pedroseabra1091)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 * Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
