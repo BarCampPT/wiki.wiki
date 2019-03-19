@@ -24,6 +24,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * How to code Happiness? And why it may not work for you! - Moisés Moreira
 * _TBD_ - Mário Gago
 * Tips to remote work with 8h difference - Francisco Magalhães
+* Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
 
 ## Inscrições
 
