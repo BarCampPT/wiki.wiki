@@ -2,7 +2,8 @@
 
 **Quando:** 30 de Março de 2019 (Sábado), das 10 às 19 horas
 
-**Onde:** [Nest Collective](https://goo.gl/maps/xbcGeJVhTPR2), Coimbra
+**Onde:** [Nest Collective](https://goo.gl/maps/xbcGeJVhTPR2), Coimbra<br/>
+_(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º andar)_
 
 **Detalhes:**
 * Entrada e participação livres: qualquer pessoa pode inscrever-se e qualquer pessoa pode fazer uma apresentação;
