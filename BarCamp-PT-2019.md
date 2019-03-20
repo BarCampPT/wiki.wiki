@@ -25,6 +25,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * _TBD_ - Mário Gago
 * Tips to remote work with 8h difference - Francisco Magalhães
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
+* _TBD_ - Mário Silva
 
 ## Inscrições
 
@@ -54,6 +55,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
 * Moisés Moreira - [@Moises](http://moisesmoreira.com/)
 * Francisco Magalhães - [@franciscomsm](https://www.linkedin.com/in/franciscomsm/)
+* Mário Silva - [@mjgsilva](https://twitter.com/mjgsilva)
 
 
 ## Tópicos pedidos ##
