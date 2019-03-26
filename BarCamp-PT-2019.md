@@ -38,7 +38,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * Henrique Macedo - [@henrikemacedo](https://twitter.com/henrikemacedo)
 * Pedro Gaspar - [@pedrogaspar](https://twitter.com/pedrogaspar)
 * Alcides Fonseca - [@alcides](https://alcidesfonseca.com)
-* Bruno Santos [@pheres](https://twitter.com/pheres)
 * Luís Cardoso [@lfac-pt](https://twitter.com/lfacpt)
 * Maria Margarida – [@mariaguigaas](https://twitter.com/mariaguigaas)
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
