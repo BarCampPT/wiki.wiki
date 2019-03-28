@@ -52,7 +52,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * Luís Cardoso [@lfac-pt](https://twitter.com/lfacpt)
 * Maria Margarida – [@mariaguigaas](https://twitter.com/mariaguigaas)
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
-* João Oliveira - [@jpboliv](https://twitter.com/jpboliv)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
 * Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
 * Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
