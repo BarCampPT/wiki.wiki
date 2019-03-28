@@ -32,7 +32,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * _TBD_ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * _TBD_ - Luís Cardoso
-* How to code Happiness? And why it may not work for you! - Moisés Moreira
 * _TBD_ - Mário Gago
 * Tips to remote work with 8h difference - Francisco Magalhães
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
@@ -60,7 +59,6 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * Soraia Freire - [@tinky_3000](https://twitter.com/tinky_3000)
 * Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
 * André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
-* Moisés Moreira - [@Moises](http://moisesmoreira.com/)
 * Francisco Magalhães - [@franciscomsm](https://www.linkedin.com/in/franciscomsm/)
 * Mário Silva - [@mjgsilva](https://twitter.com/mjgsilva)
 
