@@ -12,6 +12,16 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * As apresentações podem ser de 5 a 45 minutos (com tempo para Q&A);
 * Regista-te no wiki e edita esta página para te inscreveres.
 
+## Programa
+
+* 10:00 Introdução ao Barcamp + Conhecer os Participantes
+* 10:30 Half Baked
+* 11:00 Apresentações (parte 1)
+* 13:00 Almoço
+* 14:30 Apresentações (parte 2)
+* 16:30 Lanche
+* 17:00 Apresentações (parte 3)
+
 ## Apresentações
 
 *Adiciona aqui a tua apresentação.*
