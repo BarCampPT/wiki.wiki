@@ -12,6 +12,8 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * As apresentações podem ser de 5 a 45 minutos (com tempo para Q&A);
 * Regista-te no wiki e edita esta página para te inscreveres.
 
+[Contacto (Sérgio)](mailto:me@sergiosantos.info)
+
 ## Programa
 
 * 10:00 Introdução ao Barcamp + Conhecer os Participantes
