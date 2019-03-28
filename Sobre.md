@@ -9,7 +9,7 @@ O BarCamp Portugal existe desde Setembro de 2006 e reúne pessoas que se juntam 
 Em Portugal, a [Webreakstuff](http://webreakstuff.com) organizou o primeiro em 2006 no Departamento de Engenharia Informática da Universidade de Coimbra. Ao longo de 10 anos houve as seguintes edições:
 
 * **BarCamp PT 2006**, 2-3 Setembro 2006, Coimbra ([fotos](https://www.flickr.com/groups/barcamppt/))
-* **BarCamp PT 2007** 1-2 Setembro 2007, Coimbra ([vídeo](https://www.youtube.com/watch?v=UtvHpzL3-F8 vídeo))
+* **BarCamp PT 2007** 1-2 Setembro 2007, Coimbra ([vídeo](https://www.youtube.com/watch?v=UtvHpzL3-F8))
 * **BarCamp FCT 2008** 24 Maio 2008, Lisboa
 * **BarCamp PT 2008** 6-7 Setembro, Coimbra
 * **BarCamp PT Spring 2009** 28-29 Março, Coimbra ([vídeo](https://vimeo.com/3941172), [fotos](http://nunodantas.com/gallery2/main.php?g2_itemId=14))
