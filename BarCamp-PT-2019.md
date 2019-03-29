@@ -31,7 +31,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * Como montar uma Rádio online 📻 - Sérgio Santos
 * _TBD_ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
-* _TBD_ - Luís Cardoso
+* The history of Frontend at Feedzai - Luís Cardoso
 * _TBD_ - Mário Gago
 * Tips to remote work with 8h difference - Francisco Magalhães
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
