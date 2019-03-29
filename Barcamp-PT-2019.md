@@ -1,3 +1,5 @@
+<img src="https://github.com/BarCampPT/wiki/blob/master/barcamp_logo.png?raw=true" alt="Barcamp PT Logo" width=400/>
+
 ## Informações
 
 **Quando:** 30 de Março de 2019 (Sábado), das 10 às 19 horas
