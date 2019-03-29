@@ -17,7 +17,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 ## Programa
 
 * 10:00 Introdução ao Barcamp + Conhecer os Participantes
-* 10:30 Half Baked
+* 10:30 [Half Baked](https://500hats.typepad.com/500blogs/2006/08/foo_halfbaked_w.html)
 * 11:00 Apresentações (parte 1)
 * 13:00 Almoço
 * 14:30 Apresentações (parte 2)
