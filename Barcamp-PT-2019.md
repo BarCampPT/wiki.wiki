@@ -35,7 +35,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * The history of Frontend at Feedzai - Luís Cardoso
 * _TBD_ - Mário Gago
-* Tips to remote work with 8h difference - Francisco Magalhães
+* ~~Tips to remote work with 8h difference - Francisco Magalhães~~
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
 * _TBD_ - Mário Silva
 
