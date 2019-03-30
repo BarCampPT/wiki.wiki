@@ -31,7 +31,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 *Adiciona aqui a tua apresentação.*
 
 * Como montar uma Rádio online 📻 - Sérgio Santos
-* Code practice and mentorship with Exercism - Pedro Gaspar
+* Code practice and mentorship with Exercism ✌️ - Pedro Gaspar
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * The history of Frontend at Feedzai - Luís Cardoso
 * _TBD_ - Mário Gago
