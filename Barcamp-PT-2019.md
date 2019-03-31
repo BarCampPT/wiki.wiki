@@ -28,7 +28,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 
 ## Apresentações
 
-* [https://drive.google.com/open?id=1H2yfyD-0Weas45BFWIssIsujRQUvZQYPGYTzvGqiVZA](Como montar uma Rádio online 📻) - Sérgio Santos
+* [Como montar uma Rádio online  📻](https://drive.google.com/open?id=1H2yfyD-0Weas45BFWIssIsujRQUvZQYPGYTzvGqiVZA) - Sérgio Santos
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * Lessons Learned: GraphQL on Ruby on Rails - Mário Silva
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
