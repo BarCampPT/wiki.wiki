@@ -28,46 +28,29 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 
 ## Apresentações
 
-*Adiciona aqui a tua apresentação.*
-
-* Como montar uma Rádio online 📻 - Sérgio Santos
-* Code practice and mentorship with Exercism ✌️ - [Slide Deck](https://speakerdeck.com/pgaspar/code-practice-and-mentorship-with-exercism) - Pedro Gaspar
+* [https://drive.google.com/open?id=1H2yfyD-0Weas45BFWIssIsujRQUvZQYPGYTzvGqiVZA](Como montar uma Rádio online 📻) - Sérgio Santos
 * How to respect the code and be proud of your legacy? - Bruno Correia
-* The history of Frontend at Feedzai - Luís Cardoso
-* _TBD_ - Mário Gago
-* ~~Tips to remote work with 8h difference - Francisco Magalhães~~
+* Lessons Learned: GraphQL on Ruby on Rails - Mário Silva
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
-* _TBD_ - Mário Silva
+* The history of Frontend at Feedzai - Luís Cardoso
+* Code practice and mentorship with Exercism ✌️ - [Slide Deck](https://speakerdeck.com/pgaspar/code-practice-and-mentorship-with-exercism) - Pedro Gaspar
+* Bar Aberto - Miguel Antunes
 
 ## Inscrições
-
-*Inscreve-te adicionando o teu nome à lista.*
 
 * Sérgio Santos - [@sdsantos](https://twitter.com/sdsantos)
 * José Teixeira - [@jrrmtx](https://twitter.com/jrrmtx)
 * Cláudia Acabado – [@claudiaacabado](https://twitter.com/ClaudiaAcabado)
-* Fred Oliveira - [@f](https://twitter.com/f)
 * Pedro Gaspar - [@pedrogaspar](https://twitter.com/pedrogaspar)
-* Alcides Fonseca - [@alcides](https://alcidesfonseca.com)
 * Luís Cardoso [@lfac-pt](https://twitter.com/lfacpt)
-* Maria Margarida – [@mariaguigaas](https://twitter.com/mariaguigaas)
 * Bruno Correia - [@bffcorreia](https://twitter.com/bffcorreia)
 * David Francisco - [@dmfrancisco](https://twitter.com/dmfrancisco)
-* Pedro Santa – [@pedrosanta](https://twitter.com/pedrosanta)
-* Mário Gago – [@mgago](https://twitter.com/mariocadeiras)
-* Daniel Lopes - [@danflopes](https://twitter.com/danflopes)
-* JD Costa - [@joaodiogocosta](https://twitter.com/joaodiogocosta)
-* Ricardo Ferreira - [@thegiantbeast](https://twitter.com/TheGiantBeast)
-* Soraia Freire - [@tinky_3000](https://twitter.com/tinky_3000)
 * Joana Oliveira - [@joanasoliv](https://twitter.com/@joanasoliv)
-* André Perdigão - [@andrepcg](https://twitter.com/andrepcg)
-* Francisco Magalhães - [@franciscomsm](https://www.linkedin.com/in/franciscomsm/)
 * Mário Silva - [@mjgsilva](https://twitter.com/mjgsilva)
-
+* Miguel Antunes - [@miguelantunes](https://twitter.com/miguelantunes)
+* Ana Sofia Pinho - [@AnaSofiaPinho](https://twitter.com/AnaSofiaPinho)
 
 ## Tópicos pedidos ##
-
-*Adiciona aqui tópicos para apresentações que gostavas de ver.*
 
 * Usabilidade em dispositivos móveis
 * AR
