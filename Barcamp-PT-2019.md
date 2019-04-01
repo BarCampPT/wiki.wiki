@@ -30,8 +30,8 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * [How to respect the code and be proud of your legacy?](https://speakerdeck.com/bffcorreia/how-to-respect-the-code-and-be-proud-of-your-legacy) - Bruno Correia
 * [Lessons Learned - GraphQL API: Ruby on Rails](https://speakerdeck.com/mjgsilva/lessons-learned-graphql-api-ruby-on-rails) - Mário Silva
 * [Como cuidar de plantas](https://docs.google.com/presentation/d/1Ot2YRBimsLy34hhGZRzJQcBLPmy0h_b3F9ER_CtxSEY/edit?usp=sharing)🌱 – Cláudia Acabado
-* The history of Frontend at Feedzai - [Slides](https://drive.google.com/file/d/1QJtftgabELA09Fd0fO-50lfOS6nfBLji/view?usp=sharing) - Luís Cardoso
-* Code practice and mentorship with Exercism ✌️ - [Slide Deck](https://speakerdeck.com/pgaspar/code-practice-and-mentorship-with-exercism) - Pedro Gaspar
+* [The history of Frontend at Feedzai](https://drive.google.com/file/d/1QJtftgabELA09Fd0fO-50lfOS6nfBLji/view?usp=sharing) - Luís Cardoso
+* [Code practice and mentorship with Exercism ✌️](https://speakerdeck.com/pgaspar/code-practice-and-mentorship-with-exercism) - Pedro Gaspar
 * Bar Aberto - Miguel Antunes
 
 ## Inscrições
