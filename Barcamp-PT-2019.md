@@ -32,7 +32,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 * How to respect the code and be proud of your legacy? - Bruno Correia
 * Lessons Learned: GraphQL on Ruby on Rails - Mário Silva
 * Como ser um bom cuidador de plantas 🌱 – Cláudia Acabado
-* The history of Frontend at Feedzai - Luís Cardoso
+* The history of Frontend at Feedzai - [Slides](https://drive.google.com/file/d/1QJtftgabELA09Fd0fO-50lfOS6nfBLji/view?usp=sharing) - Luís Cardoso
 * Code practice and mentorship with Exercism ✌️ - [Slide Deck](https://speakerdeck.com/pgaspar/code-practice-and-mentorship-with-exercism) - Pedro Gaspar
 * Bar Aberto - Miguel Antunes
 
