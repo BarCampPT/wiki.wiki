@@ -27,7 +27,7 @@ _(Entrada pelas Galerias Avenida, na Av. Sá da Bandeira, e subir até ao 6º an
 ## Apresentações
 
 * [Como montar uma Rádio online  📻](https://drive.google.com/open?id=1H2yfyD-0Weas45BFWIssIsujRQUvZQYPGYTzvGqiVZA) - Sérgio Santos
-* How to respect the code and be proud of your legacy? - Bruno Correia
+* [How to respect the code and be proud of your legacy?](https://speakerdeck.com/bffcorreia/how-to-respect-the-code-and-be-proud-of-your-legacy) - Bruno Correia
 * Lessons Learned - GraphQL API: Ruby on Rails - Mário Silva
 * [Como cuidar de plantas](https://docs.google.com/presentation/d/1Ot2YRBimsLy34hhGZRzJQcBLPmy0h_b3F9ER_CtxSEY/edit?usp=sharing)🌱 – Cláudia Acabado
 * The history of Frontend at Feedzai - [Slides](https://drive.google.com/file/d/1QJtftgabELA09Fd0fO-50lfOS6nfBLji/view?usp=sharing) - Luís Cardoso
